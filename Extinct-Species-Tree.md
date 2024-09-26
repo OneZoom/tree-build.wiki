@@ -36,3 +36,9 @@ Another challenge is that including extinct species can make the tree significan
 Conceivably, we could add some UI magic which filters the tree into 'only extant' and 'only extinct' modes, and hides all unwanted trees. But that would involve a fairly significant change to the OneZoom UI layer, which we're not ready for at this point.
 
 It is worth noting that the extinct tree does contain a selection of extant taxa, to help the user understand where they fit relative to extinct species. For instance, it includes nodes for [modern birds](https://www.onezoom.org/extinct/life/@Aves=81461). Most people know that birds are dinosaurs, but seeing exactly where they fit in the dinosaur tree helps deepen that knowledge.
+
+### Known issues
+
+- **Tree completeness**: the tree is incomplete, and you may find entire missing clades. Please do open issues, preferably with links to Wikipedia pages that have cladograms for those.
+- **Poor image crops**: if the Wikipedia image has a very elongated shape, it is hard to find a proper crop. We use the Azure AI Vision service to automatically get crops, but it doesn't always do a great job.
+- **Leaf inconsistency**: leaves are a mix of species, genera and high level clades, and this needs more consistency.

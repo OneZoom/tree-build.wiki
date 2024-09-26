@@ -1,9 +1,9 @@
-## TL;DR
+### TL;DR
 
 - Try the new Extinct tree at https://www.onezoom.org/extinct/life/.
 - Please report any issues or share suggestions on https://github.com/OneZoom/tree-build/issues/new. If you don't have a GitHub account, you can email david.ebbo@gmail.com (but public discussion is preferred).
 
-## A OneZoom tree for extinct species.
+### Motivation
 
 The main OneZoom tree (https://www.onezoom.org/life/) is focused on living species. This project aims to build a similar tree for extinct species. It is still in an early form, and the goal is to get some initial feedback.
 

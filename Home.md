@@ -1,1 +1,1 @@
-[[extinct]] has information on the extinct tree project.
+[[Extinct Species Tree]] has information on the extinct tree project.
